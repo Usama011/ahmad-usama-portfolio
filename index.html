@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahmad Usama portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio for a senior Android developer. Visitors read about skills, work history and projects, and copy an email address to get in touch. Dark teal and pale ice bands with pink accents and a drawn phone showing a live chat. Also called a personal website, online CV or resume page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ahmad Usama, senior Android developer in Pakistan. Kotlin, Jetpack Compose and real-time apps. Open to remote work.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#06222e;--deep:#0b3140;--ice:#dff1f7;--pink:#ff2e7e;--soft:#a9c9d5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--ink);color:var(--ice);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.6vw,48px);margin-bottom:36px}h3{font-size:23px}p{margin:0}
+ul{margin:0;padding:0;list-style:none}a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
+.light{background:var(--ice);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:10px;font:600 16px Inter,system-ui,sans-serif;text-decoration:none;border:2px solid var(--ice);background:none;color:var(--ice);cursor:pointer}
+.btn.main{background:var(--ice);color:var(--ink)}.btn:hover{background:var(--pink);border-color:var(--pink);color:#1b0310}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--ink);padding:0 max(5vw,18px);border-bottom:1px solid #1c4555}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:60px}
+nav b{font:700 20px "Space Grotesk",sans-serif}
+nav div div{display:flex;gap:26px;font-size:15px}nav div div a:hover{color:var(--pink)}
+@media(max-width:640px){nav div div{gap:16px;font-size:14px}nav .opt{display:none}}
+</style>
+<nav aria-label="Main"><div class="in"><a href="#top"><b>Ahmad Usama</b></a>
+<div><a class="opt" href="#about">About</a><a class="opt" href="#skills">Skills</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{padding-block:clamp(40px,6vw,76px) 0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(44px,7.4vw,86px);line-height:.98}
+.hero .role{font:500 clamp(20px,2.4vw,27px)/1.3 "Space Grotesk",sans-serif;margin:20px 0 18px}
+.hero .txt{padding-bottom:clamp(20px,6vw,76px)}
+.hero .lead{color:var(--soft);max-width:50ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stage{position:relative;align-self:end;display:flex;justify-content:center}
+.stage::before{content:"";position:absolute;width:130%;aspect-ratio:1;border-radius:50%;background:var(--pink);top:14%;left:-6%}
+.phone{position:relative;width:min(320px,82vw);height:520px;background:#02141c;border-radius:44px 44px 0 0;padding:12px 12px 0;box-shadow:inset 0 0 0 2px #3a6678,-22px 18px 0 #b80f52}
+.scr{height:100%;background:#f7fcfe;color:var(--ink);border-radius:33px 33px 0 0;padding:16px 15px;font-size:14px;line-height:1.42;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid #cfe3ea;margin-bottom:14px}
+.bar b{font:700 17px "Space Grotesk",sans-serif}.live{display:flex;align-items:center;gap:6px;font-size:13px}
+.live::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.msg{width:fit-content;max-width:86%;padding:10px 13px;border-radius:16px 16px 16px 4px;background:var(--ice);margin-bottom:10px}
+.me{margin-left:auto;background:var(--ink);color:var(--ice);border-radius:16px 16px 4px 16px}
+.sys{text-align:center;font-size:13px;color:#3d6272;margin:14px 0}
+.cur{display:inline-block;width:8px;height:15px;background:var(--pink);vertical-align:-2px;animation:pulse 1s steps(1) infinite}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr;gap:12px}.phone{height:400px}.stage::before{width:100%;left:0}}
+</style>
+<header class="band hero" id="top"><div class="in">
+<div class="txt"><h1>Ahmad Usama</h1>
+<p class="role">Senior Android developer, Kotlin and Jetpack Compose</p>
+<p class="lead">I build native Android apps that stay connected: live chat, streaming responses and notifications that arrive when they should. Based in Pakistan and open to remote work.</p>
+<div class="acts"><a class="btn main" href="#projects">See projects</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<div class="stage" role="img" aria-label="Illustration of an Android chat app that reconnects and streams a reply"><div class="phone" aria-hidden="true"><div class="scr">
+<div class="bar"><b>Assistant</b><span class="live">Live</span></div>
+<p class="msg me">Is my order on its way?</p>
+<p class="msg">Yes. It left the warehouse this morning.</p>
+<p class="sys">Connection lost. Reconnecting</p>
+<p class="sys">Back online, messages in order</p>
+<p class="msg me">When will it arrive?</p>
+<p class="msg">It should reach you this afternoon. I can send a notification when the driver is <span class="cur"></span></p>
+</div></div></div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,6vw,90px);align-items:start}
+.about h2{margin-bottom:22px}.about p+p{margin-top:14px}
+.facts{display:grid;gap:22px}.facts div{display:grid;grid-template-columns:minmax(0,150px) 1fr;gap:18px;align-items:center}
+.facts .big{font-size:56px}.facts div:nth-child(2) .big{color:#c4004f}
+@media(max-width:760px){.about{grid-template-columns:1fr}.facts div{grid-template-columns:130px 1fr}.facts .big{font-size:46px}}
+</style>
+<section class="band light" id="about"><div class="in about">
+<div><h2>Ten years of native Android</h2>
+<p>I lead Android development at Systems Limited, where I build enterprise apps on Clean Architecture with MVVM and MVI. Before that I worked on payments, secure enterprise apps and Bluetooth-connected devices.</p>
+<p>I care about the parts users only notice when they fail: reconnection, message order, offline data and startup time. I also mentor developers and lead code reviews.</p></div>
+<div class="facts"><div><span class="big">10+</span><span>years building Android apps</span></div><div><span class="big">35%</span><span>faster app startup at Systems Limited</span></div><div><span class="big">5</span><span>companies, since 2016</span></div></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 44px}
+.skills h3{margin-bottom:12px}.skills ul{display:flex;flex-wrap:wrap;gap:8px}
+.skills li{background:var(--deep);border-radius:8px;padding:6px 12px;font-size:15px}
+.skills .hot li{background:var(--pink);color:#1b0310;font-weight:600}
+@media(max-width:900px){.skills{grid-template-columns:1fr 1fr}}@media(max-width:560px){.skills{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills"><div class="in"><h2>What I work with</h2><div class="skills" id="sk"></div></div></section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,240px) 1fr;gap:10px 44px;padding:28px 0;border-top:2px solid var(--ink)}
+.job .when{font-weight:600}.job .co{margin:4px 0 12px}.job li{padding-left:20px;position:relative;max-width:68ch}
+.job li+li{margin-top:7px}.job li::before{content:"";position:absolute;left:0;top:.65em;width:8px;height:8px;background:var(--pink);border-radius:50%}
+@media(max-width:700px){.job{grid-template-columns:1fr}}
+</style>
+<section class="band light" id="work"><div class="in"><h2>Where I have worked</h2><div id="jobs"></div></div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.proj article{background:var(--deep);border-radius:18px;overflow:hidden}
+.proj article:first-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;background:var(--ice);color:var(--ink)}
+.proj svg{display:block;width:100%;height:auto}.proj .t{padding:26px 26px 30px;align-self:center}
+.proj p{margin-top:10px}.proj .tags{margin-top:16px;font-size:15px;font-weight:600}
+.proj article.w{grid-column:span 3;display:grid;grid-template-columns:1fr 1fr}
+@media(min-width:761px){.proj{grid-template-columns:1fr 1fr}.proj article.w{grid-column:auto;display:block}}
+@media(max-width:760px){.proj,.proj article:first-child,.proj article.w{grid-template-columns:1fr}.proj article.w{grid-column:auto}}
+</style>
+<section class="band" id="projects"><div class="in"><h2>Selected projects</h2><div class="proj">
+<article><svg viewBox="0 0 520 340" role="img" aria-label="A phone and a server joined by a live connection carrying messages"><rect width="520" height="340" fill="#ff2e7e"/><path d="M0 250H520V340H0Z" fill="#b80f52"/><rect x="62" y="62" width="122" height="226" rx="20" fill="#06222e"/><rect x="71" y="72" width="104" height="206" rx="13" fill="#f7fcfe"/><rect x="80" y="90" width="66" height="26" rx="9" fill="#dff1f7"/><rect x="104" y="126" width="62" height="26" rx="9" fill="#06222e"/><rect x="80" y="162" width="76" height="44" rx="9" fill="#dff1f7"/><rect x="88" y="172" width="56" height="6" rx="3" fill="#06222e"/><rect x="88" y="186" width="34" height="6" rx="3" fill="#06222e"/><g fill="#06222e"><rect x="342" y="92" width="124" height="56" rx="9"/><rect x="342" y="158" width="124" height="56" rx="9"/><rect x="342" y="224" width="124" height="56" rx="9"/></g><g fill="#dff1f7"><circle cx="364" cy="120" r="7"/><circle cx="364" cy="186" r="7"/><circle cx="364" cy="252" r="7"/><path d="M388 116h60v8h-60zM388 182h60v8h-60zM388 248h60v8h-60z"/></g><path d="M192 170H334" stroke="#06222e" stroke-width="5"/><g fill="#f7fcfe"><rect x="204" y="156" width="28" height="28" rx="7"/><rect x="248" y="156" width="28" height="28" rx="7"/><rect x="292" y="156" width="28" height="28" rx="7"/></g></svg>
+<div class="t"><h3>Real-time AI chat</h3><p>In-app chat with replies that stream in over a persistent WebSocket connection. It handles reconnection, keeps messages in order and updates the screen as each part arrives.</p><p class="tags">WebSockets, streaming, incremental UI updates</p></div></article>
+<article class="w"><svg viewBox="0 0 520 250" role="img" aria-label="A passport page beside a fingerprint"><rect width="520" height="250" fill="#dff1f7"/><rect x="70" y="46" width="230" height="164" rx="12" fill="#06222e"/><rect x="90" y="66" width="66" height="84" rx="6" fill="#a9c9d5"/><circle cx="123" cy="97" r="15" fill="#06222e"/><path d="M98 150c0-34 50-34 50 0z" fill="#06222e"/><path d="M174 74h100v9H174zM174 96h74v9h-74zM174 118h88v9h-88z" fill="#a9c9d5"/><path d="M90 170h190M90 188h190" stroke="#ff2e7e" stroke-width="8" stroke-dasharray="9 5"/><g fill="none" stroke="#ff2e7e" stroke-width="7" stroke-linecap="round"><path d="M352 162v-32a46 46 0 0 1 92 0v32"/><path d="M370 176v-46a28 28 0 0 1 56 0v46"/><path d="M388 186v-56a10 10 0 0 1 20 0v56"/></g></svg>
+<div class="t"><h3>Identity checks</h3><p>Document reading, passport code recognition, live face detection and fingerprint verification inside Android apps.</p><p class="tags">OCR, passport MRZ, face detection, biometrics</p></div></article>
+<article class="w"><svg viewBox="0 0 520 250" role="img" aria-label="A phone exchanging signals with a small sensor device"><rect width="520" height="250" fill="#a9c9d5"/><rect x="84" y="34" width="104" height="190" rx="18" fill="#06222e"/><rect x="92" y="44" width="88" height="170" rx="11" fill="#f7fcfe"/><path d="M102 150l16-22 15 14 18-40 20 30" fill="none" stroke="#ff2e7e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M102 176h68v8h-68zM102 64h42v9h-42z" fill="#06222e"/><g fill="none" stroke="#06222e" stroke-width="7" stroke-linecap="round"><path d="M222 100q20 28 0 56M246 84q32 44 0 88M270 68q44 60 0 120"/></g><circle cx="386" cy="128" r="62" fill="#06222e"/><circle cx="386" cy="128" r="42" fill="#0b3140"/><circle cx="386" cy="128" r="13" fill="#ff2e7e"/></svg>
+<div class="t"><h3>Connected-device apps</h3><p>Apps that hold a steady Bluetooth Low Energy connection to a device and react as its data changes.</p><p class="tags">BLE, asynchronous data, event-driven state</p></div></article>
+</div></div></section>
+
+<style>
+.edu{background:var(--pink);color:#1b0310;padding-block:44px}.edu .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px}
+.edu h2{font-size:clamp(27px,3.4vw,38px);margin:0 0 6px}.edu .big{font-size:25px}
+</style>
+<section class="band edu" aria-label="Education"><div class="in"><div><h2>Master of Computer Science</h2><p>COMSATS University Islamabad, 2013 to 2015</p></div><span class="big">Gold medalist</span></div></section>
+
+<style>
+.contact h2{margin-bottom:16px}.contact .mail{display:block;font:500 clamp(21px,4.6vw,46px)/1.2 "Space Grotesk",sans-serif;margin:26px 0;overflow-wrap:anywhere;text-underline-offset:.18em;text-decoration-color:var(--pink)}
+.contact [role=status]{min-height:26px;margin-top:12px;color:var(--soft)}
+footer{padding:24px max(5vw,18px);border-top:1px solid #1c4555;font-size:15px;color:var(--soft)}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer a{display:inline-block;padding:10px 0}
+</style>
+<section class="band contact" id="contact"><div class="in"><h2>Hiring for Android?</h2><p>Tell me about the app and the team. I am open to remote roles.</p>
+<a class="mail" href="mailto:cadetusama011@gmail.com">cadetusama011@gmail.com</a>
+<button class="btn main" id="copy" type="button">Copy email address</button><p role="status" id="st"></p></div></section>
+<footer><div class="in"><span>Ahmad Usama, Pakistan</span><a href="#top">Back to top</a></div></footer>
+
+<script>{
+const skills=[
+["Real-time and networking",["WebSockets","Streaming responses","REST APIs","GraphQL (Apollo)","Retrofit","OkHttp"],1],
+["Languages and UI",["Kotlin","Java","Dart","Jetpack Compose","XML","Material Design 3"]],
+["State and concurrency",["Coroutines","Flow","StateFlow","LiveData","ViewModel","WorkManager"]],
+["Architecture",["Clean Architecture","MVVM","MVI","SOLID","Modular apps","Hilt","Dagger"]],
+["Data and device",["Room","DataStore","Offline sync","BLE","NFC","CameraX","Biometrics"]],
+["Firebase, testing and release",["FCM","Crashlytics","Remote Config","JUnit","Mockito","Espresso","Jenkins","Azure DevOps","Fastlane"]]];
+const jobs=[
+["Nov 2023 to present","Lead Android Developer","Systems Limited",["Lead native Android development for enterprise apps with Kotlin, Jetpack Compose, MVVM/MVI and Hilt.","Improved app startup performance by 35% and reduced memory use.","Build reactive state with Coroutines, Flow and StateFlow, and run background work with WorkManager.","Integrated FCM push notifications, Crashlytics and Remote Config.","Mentor developers and lead code reviews."]],
+["Dec 2021 to Dec 2023","Mobile Application Developer","ArzagPlus",["Led the move of the codebase to Kotlin and built native Android and Flutter apps.","Integrated payment gateways and delivered PCI-compliant features.","Built release pipelines with Azure DevOps and Fastlane."]],
+["Jan 2019 to Dec 2021","Android Developer","SmartSign UAE",["Built secure enterprise Android apps with REST APIs and Firebase.","Contributed to Docker-based workflows and automated testing."]],
+["Jun 2017 to Dec 2018","Android Developer","EntropyX",["Built Bluetooth Low Energy apps with persistent device connections.","Implemented MVP architecture, with unit and UI tests."]],
+["Jan 2016 to May 2017","Android Developer","BhimSoft",["Developed MVVM-based Android apps with REST APIs."]]];
+const $=i=>document.getElementById(i),li=a=>a.map(x=>`<li>${x}</li>`).join("");
+$("sk").innerHTML=skills.map(([h,a,hot])=>`<div class="${hot?"hot":""}"><h3>${h}</h3><ul>${li(a)}</ul></div>`).join("");
+$("jobs").innerHTML=jobs.map(([w,r,c,a])=>`<article class="job"><p class="when">${w}</p><div><h3>${r}</h3><p class="co">${c}</p><ul>${li(a)}</ul></div></article>`).join("");
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("cadetusama011@gmail.com");$("st").textContent="Email address copied."}catch{$("st").textContent="Copying was blocked. Select the address above instead."}});
+}</script>
+</body>
+</html>
